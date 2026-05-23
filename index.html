@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biblia RV60 – Panel de Control OBS</title>
+  <link rel="stylesheet" href="biblia-obs.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="header-brand">
+      <div class="header-icon">✝</div>
+      <h1>
+        Biblia RV60 – OBS
+        <span>Panel de Control · Desarrollado por a</span>
+      </h1>
+    </div>
+    <div class="status-badge">
+      <div class="status-dot" id="statusDot"></div>
+      <span id="statusText">En espera</span>
+    </div>
+  </header>
+
+  <!-- ===== MAIN ===== -->
+  <main class="main">
+
+    <!-- Sidebar: selector de libros -->
+    <aside class="sidebar">
+      <div class="sidebar-title">📖 Libros de la Biblia</div>
+      <div class="search-box">
+        <input type="text" id="bookSearch" placeholder="Buscar libro…" autocomplete="off" />
+      </div>
+      <div id="bookList" class="book-list"></div>
+    </aside>
+
+    <!-- Panel derecho -->
+    <div class="panel">
+
+      <!-- Búsqueda de versículo -->
+      <div class="card">
+        <div class="card-title">📍 Seleccionar Versículo</div>
+
+        <div class="verse-selector">
+          <div class="field">
+            <label for="inputChapter">Capítulo</label>
+            <input type="number" id="inputChapter" min="1" placeholder="1" />
+          </div>
+          <div class="field">
+            <label for="inputVerse">Versículo</label>
+            <input type="number" id="inputVerse" min="1" placeholder="1" />
+          </div>
+        </div>
+
+        <!-- Vista previa -->
+        <div class="verse-preview">
+          <div class="verse-preview-ref" id="versePreviewRef"></div>
+          <div class="verse-preview-text" id="versePreviewText">
+            <span class="verse-preview-empty">Selecciona libro, capítulo y versículo…</span>
+          </div>
+        </div>
+
+        <div id="msgBox" class="msg"></div>
+
+        <!-- Botones -->
+        <div class="btn-row" style="margin-top:14px">
+          <button class="btn btn-primary" id="btnSendObs" disabled>
+            ▶ Enviar a OBS
+          </button>
+          <button class="btn btn-secondary" id="btnSearch">
+            🔍 Buscar
+          </button>
+          <button class="btn btn-danger" id="btnClear">
+            ✕ Limpiar pantalla
+          </button>
+          <button class="btn btn-secondary" id="btnOpenDisplay"
+                  style="margin-left:auto" title="Abre la ventana de presentación">
+            🖥 Abrir pantalla OBS
+          </button>
+        </div>
+      </div>
+
+      <!-- Libro seleccionado actual -->
+      <div style="font-family:'Cinzel',serif;font-size:0.68rem;
+                  letter-spacing:0.1em;color:var(--text-dim);padding:0 2px">
+        LIBRO ACTIVO: <span id="selectedBookLabel" style="color:var(--gold)">—</span>
+      </div>
+
+      <!-- Historial -->
+      <div class="card">
+        <div class="card-title">🕐 Historial reciente</div>
+        <div class="history-list" id="historyList">
+          <p class="verse-preview-empty" style="padding:8px 2px">Sin historial aún.</p>
+        </div>
+      </div>
+
+    </div><!-- /panel -->
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <span class="footer-brand">Biblia Reina-Valera 1960 · Desarrollado por a</span>
+    <span>Plugin para OBS Studio · Uso offline</span>
+  </footer>
+
+</div><!-- /app -->
+
+<!-- Carga la biblia desde el JSON local -->
+<script id="bibleDataScript" data-src="biblia_rv60.json" src="biblia-obs.js"></script>
+</body>
+</html>

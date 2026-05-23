@@ -1,0 +1,208 @@
+{
+  "books": {
+    "Génesis": {
+      "chapters": {
+        "1": {
+          "1": "En el principio creó Dios los cielos y la tierra.",
+          "2": "Y la tierra estaba desordenada y vacía, y las tinieblas estaban sobre la faz del abismo, y el Espíritu de Dios se movía sobre la faz de las aguas.",
+          "3": "Y dijo Dios: Sea la luz; y fue la luz."
+        }
+      }
+    },
+    "Éxodo": {
+      "chapters": {}
+    },
+    "Levítico": {
+      "chapters": {}
+    },
+    "Números": {
+      "chapters": {}
+    },
+    "Deuteronomio": {
+      "chapters": {}
+    },
+    "Josué": {
+      "chapters": {}
+    },
+    "Jueces": {
+      "chapters": {}
+    },
+    "Rut": {
+      "chapters": {}
+    },
+    "1 Samuel": {
+      "chapters": {}
+    },
+    "2 Samuel": {
+      "chapters": {}
+    },
+    "1 Reyes": {
+      "chapters": {}
+    },
+    "2 Reyes": {
+      "chapters": {}
+    },
+    "1 Crónicas": {
+      "chapters": {}
+    },
+    "2 Crónicas": {
+      "chapters": {}
+    },
+    "Esdras": {
+      "chapters": {}
+    },
+    "Nehemías": {
+      "chapters": {}
+    },
+    "Ester": {
+      "chapters": {}
+    },
+    "Job": {
+      "chapters": {}
+    },
+    "Salmos": {
+      "chapters": {}
+    },
+    "Proverbios": {
+      "chapters": {}
+    },
+    "Eclesiastés": {
+      "chapters": {}
+    },
+    "Cantares": {
+      "chapters": {}
+    },
+    "Isaías": {
+      "chapters": {}
+    },
+    "Jeremías": {
+      "chapters": {}
+    },
+    "Lamentaciones": {
+      "chapters": {}
+    },
+    "Ezequiel": {
+      "chapters": {}
+    },
+    "Daniel": {
+      "chapters": {}
+    },
+    "Oseas": {
+      "chapters": {}
+    },
+    "Joel": {
+      "chapters": {}
+    },
+    "Amós": {
+      "chapters": {}
+    },
+    "Abdías": {
+      "chapters": {}
+    },
+    "Jonás": {
+      "chapters": {}
+    },
+    "Miqueas": {
+      "chapters": {}
+    },
+    "Nahúm": {
+      "chapters": {}
+    },
+    "Habacuc": {
+      "chapters": {}
+    },
+    "Sofonías": {
+      "chapters": {}
+    },
+    "Hageo": {
+      "chapters": {}
+    },
+    "Zacarías": {
+      "chapters": {}
+    },
+    "Malaquías": {
+      "chapters": {}
+    },
+    "Mateo": {
+      "chapters": {}
+    },
+    "Marcos": {
+      "chapters": {}
+    },
+    "Lucas": {
+      "chapters": {}
+    },
+    "Juan": {
+      "chapters": {}
+    },
+    "Hechos": {
+      "chapters": {}
+    },
+    "Romanos": {
+      "chapters": {}
+    },
+    "1 Corintios": {
+      "chapters": {}
+    },
+    "2 Corintios": {
+      "chapters": {}
+    },
+    "Gálatas": {
+      "chapters": {}
+    },
+    "Efesios": {
+      "chapters": {}
+    },
+    "Filipenses": {
+      "chapters": {}
+    },
+    "Colosenses": {
+      "chapters": {}
+    },
+    "1 Tesalonicenses": {
+      "chapters": {}
+    },
+    "2 Tesalonicenses": {
+      "chapters": {}
+    },
+    "1 Timoteo": {
+      "chapters": {}
+    },
+    "2 Timoteo": {
+      "chapters": {}
+    },
+    "Tito": {
+      "chapters": {}
+    },
+    "Filemón": {
+      "chapters": {}
+    },
+    "Hebreos": {
+      "chapters": {}
+    },
+    "Santiago": {
+      "chapters": {}
+    },
+    "1 Pedro": {
+      "chapters": {}
+    },
+    "2 Pedro": {
+      "chapters": {}
+    },
+    "1 Juan": {
+      "chapters": {}
+    },
+    "2 Juan": {
+      "chapters": {}
+    },
+    "3 Juan": {
+      "chapters": {}
+    },
+    "Judas": {
+      "chapters": {}
+    },
+    "Apocalipsis": {
+      "chapters": {}
+    }
+  }
+}
