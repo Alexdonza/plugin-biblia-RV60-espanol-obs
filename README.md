@@ -1,0 +1,1 @@
+# plugin-biblia-RV60-espanol-obs
